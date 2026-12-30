@@ -1,0 +1,4 @@
+Voices of Late Brakers: computer voices, made on 2026-12-30 with Kokoro-82M v1.0 by hexgrad (Apache License 2.0),
+https://huggingface.co/hexgrad/Kokoro-82M , ONNX version by onnx-community, run with kokoro-js 1.2.1 (Apache License 2.0).
+The model is not part of this game. The voices belong to the model; no real person was copied for this game.
+How they were made: tools/voices.mjs. The .bin files are mono MP3 sentences, one after the other; index.json says where each one lies.

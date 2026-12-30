@@ -1,0 +1,5 @@
+Sounds used in Late Brakers. Engines, music, radio, rain and signals are made in code.
+Recordings, all Creative Commons 0 from freesound.org (no credit needed, named with thanks):
+  skid.mp3   "Chrysler LHS tire squeal 01"  https://freesound.org/s/71736/
+  smash.mp3  "Car Crash"  https://freesound.org/s/237375/
+  hit.mp3    "Collision"  https://freesound.org/s/332058/
